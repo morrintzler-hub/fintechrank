@@ -176,6 +176,15 @@ const POSTS = [
     excerpt: 'Robinhood made investing accessible, but it is not the best option for everyone. Here are six alternatives worth considering, and who each one actually suits.',
     image: '/blog-robinhood-alternatives-2026.png',
   },
+  {
+    title: "Nubank Review 2026: Is the World's Biggest Digital Bank Worth It?",
+    slug: 'nubank-review-2026',
+    published: true,
+    cat: 'Review', color: '#a855f7',
+    date: 'October 28, 2026', time: '8 min',
+    excerpt: 'Nubank has over 100 million customers across Brazil, Mexico and Colombia, making it the largest digital bank outside Asia. Here is what it actually offers and who it suits.',
+    image: '/blog-nubank-review-2026.png',
+  },
 ]
 
 // Hero SVG image for the published Stripe vs PayPal post

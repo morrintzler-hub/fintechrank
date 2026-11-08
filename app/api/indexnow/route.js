@@ -36,7 +36,7 @@ const URLS = [
     'wise-vs-payoneer-2026','best-prediction-markets-2026',
     'tradingview-review-2026','best-crypto-wallet-2026','is-revolut-safe-2026',
     'best-apps-send-money-internationally-2026',
-    'robinhood-alternatives-2026'].map(b => `${HOST}/blog/${b}`),
+    'robinhood-alternatives-2026','nubank-review-2026'].map(b => `${HOST}/blog/${b}`),
 ]
 
 export async function POST() {

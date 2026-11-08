@@ -15,11 +15,11 @@ const SUGGEST_PILLS = [
 ]
 
 const LATEST_POST = {
-  href: '/blog/robinhood-alternatives-2026',
-  tag: 'Guide',
-  title: 'Robinhood Alternatives: 6 Better Investing Apps for 2026',
-  subtitle: 'New article · 9 minute read',
-  description: 'Robinhood made investing accessible, but it is not the best option for everyone. Here are six alternatives worth considering, and who each one actually suits.',
+  href: '/blog/nubank-review-2026',
+  tag: 'Review',
+  title: "Nubank Review 2026: Is the World's Biggest Digital Bank Worth It?",
+  subtitle: 'New article · 8 minute read',
+  description: 'Nubank has over 100 million customers across Brazil, Mexico and Colombia, making it the largest digital bank outside Asia. Here is what it actually offers and who it suits.',
 }
 
 export default function HomePage() {
