@@ -5,7 +5,7 @@ readTime: "9 min read"
 category: "Guide"
 categoryColor: "#10b981"
 description: "Sending money abroad used to mean paying 3-5% in hidden fees. In 2026 that is no longer necessary. Here are the apps that actually give you a fair exchange rate."
-image: "/blog-best-apps-send-money-internationally-2026.png"
+image: "/blog-best-apps-send-money-internationally-2026.jpg"
 ---
 
 The World Bank has tracked the cost of sending money across borders for more than a decade, and the global average has barely budged. It still sits above **6%** of the amount sent. What makes that number remarkable is not its size but its invisibility: most people who pay it never see a line item for it on any receipt.

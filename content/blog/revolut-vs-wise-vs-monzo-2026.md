@@ -5,7 +5,7 @@ readTime: "11 min read"
 category: "Comparison"
 categoryColor: "#2563eb"
 excerpt: "Three of Europe's most popular neobanks compared on fees, features, international transfers, and everyday banking. The honest answer depends on who you are."
-image: "/blog-revolut-wise-monzo.png"
+image: "/blog-revolut-wise-monzo.jpg"
 ---
 
 [Revolut](/review/revolut), [Wise](/review/wise), and [Monzo](/review/monzo) together serve more than 80 million customers across Europe and beyond. They are regularly recommended in the same breath, but they were built for different purposes and remain different products in 2026.

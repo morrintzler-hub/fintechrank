@@ -5,7 +5,7 @@ readTime: "9 min read"
 category: "Guide"
 categoryColor: "#fbbf24"
 excerpt: "Buy now, pay later is now the default at most online retailers. Here is how the major providers actually differ and what the late fees really cost you."
-image: "/blog-bnpl-guide.png"
+image: "/blog-bnpl-guide.jpg"
 ---
 
 Buy now, pay later processed over $300 billion in global transaction volume in 2025. It is now offered at checkout by most major retailers, embedded into credit cards, and available as a standalone app. [Klarna](/review/klarna), [Afterpay](/review/afterpay), [Affirm](/review/affirm), and [Sezzle](/review/sezzle) handle the majority of this volume, but they operate very differently under the hood.
