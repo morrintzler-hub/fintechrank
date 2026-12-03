@@ -15,11 +15,11 @@ const SUGGEST_PILLS = [
 ]
 
 const LATEST_POST = {
-  href: '/blog/nubank-review-2026',
-  tag: 'Review',
-  title: "Nubank Review 2026: Is the World's Biggest Digital Bank Worth It?",
-  subtitle: 'New article · 8 minute read',
-  description: 'Nubank has over 100 million customers across Brazil, Mexico and Colombia, making it the largest digital bank outside Asia. Here is what it actually offers and who it suits.',
+  href: '/blog/best-neobanks-europe-2026',
+  tag: 'Comparison',
+  title: 'Best Neobanks in Europe 2026: Licences, Protection and Fees Compared',
+  subtitle: 'New article · 9 minute read',
+  description: "Europe's digital banks look alike from the app store. They are not alike underneath. Here is which ones hold real banking licences, where your deposits are protected, and who each suits.",
 }
 
 export default function HomePage() {

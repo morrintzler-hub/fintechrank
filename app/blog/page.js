@@ -185,6 +185,42 @@ const POSTS = [
     excerpt: 'Nubank has over 100 million customers across Brazil, Mexico and Colombia, making it the largest digital bank outside Asia. Here is what it actually offers and who it suits.',
     image: '/blog-nubank-review-2026.png',
   },
+  {
+    title: 'How Does Klarna Work? The Complete BNPL Guide for 2026',
+    slug: 'how-does-klarna-work-2026',
+    published: true,
+    cat: 'Guide', color: '#f59e0b',
+    date: 'November 25, 2026', time: '9 min',
+    excerpt: 'Klarna lets you split a purchase into instalments or pay later. Here is how it actually works, what the July 2026 FCA rules changed, and what it really does to your credit file.',
+    image: '/blog-how-does-klarna-work-2026.png',
+  },
+  {
+    title: 'Stripe Alternatives 2026: 6 Payment Processors Worth Switching To',
+    slug: 'stripe-alternatives-2026',
+    published: true,
+    cat: 'Guide', color: '#38bdf8',
+    date: 'November 28, 2026', time: '9 min',
+    excerpt: 'Stripe is the default for online payments, but it is not the cheapest or the best fit for every business. Here are six alternatives and the kind of company each one actually suits.',
+    image: '/blog-stripe-alternatives-2026.png',
+  },
+  {
+    title: 'Chime Review 2026: Is the Fee-Free Account Actually Free?',
+    slug: 'chime-review-2026',
+    published: true,
+    cat: 'Review', color: '#10b981',
+    date: 'December 1, 2026', time: '8 min',
+    excerpt: 'Chime has built one of the largest digital banking businesses in the US on a simple promise: no monthly fees, no overdraft fees, and your pay up to two days early. Here is what the promise is worth.',
+    image: '/blog-chime-review-2026.png',
+  },
+  {
+    title: 'Best Neobanks in Europe 2026: Licences, Protection and Fees Compared',
+    slug: 'best-neobanks-europe-2026',
+    published: true,
+    cat: 'Comparison', color: '#2563eb',
+    date: 'December 3, 2026', time: '9 min',
+    excerpt: "Europe's digital banks look alike from the app store. They are not alike underneath. Here is which ones hold real banking licences, where your deposits are protected, and who each suits.",
+    image: '/blog-best-neobanks-europe-2026.png',
+  },
 ]
 
 // Hero SVG image for the published Stripe vs PayPal post
