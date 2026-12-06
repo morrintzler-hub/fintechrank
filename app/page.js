@@ -15,11 +15,11 @@ const SUGGEST_PILLS = [
 ]
 
 const LATEST_POST = {
-  href: '/blog/best-neobanks-europe-2026',
+  href: '/blog/venmo-vs-cash-app-vs-zelle-2026',
   tag: 'Comparison',
-  title: 'Best Neobanks in Europe 2026: Licences, Protection and Fees Compared',
+  title: 'Venmo vs Cash App vs Zelle 2026: Which Is Best for Sending Money?',
   subtitle: 'New article · 9 minute read',
-  description: "Europe's digital banks look alike from the app store. They are not alike underneath. Here is which ones hold real banking licences, where your deposits are protected, and who each suits.",
+  description: "Zelle moved $1.2 trillion in 2025, Venmo charges 3% on credit cards, and Cash App now caps instant transfers at $75. How the three compare on fees, insurance and what happens when a payment goes wrong.",
 }
 
 export default function HomePage() {
