@@ -210,7 +210,7 @@ const POSTS = [
     cat: 'Review', color: '#10b981',
     date: 'December 1, 2026', time: '8 min',
     excerpt: 'Chime has built one of the largest digital banking businesses in the US on a simple promise: no monthly fees, no overdraft fees, and your pay up to two days early. Here is what the promise is worth.',
-    image: '/blog-chime-review-2026.png',
+    image: '/blog-chime-review-2026.jpg',
   },
   {
     title: 'Best Neobanks in Europe 2026: Licences, Protection and Fees Compared',
