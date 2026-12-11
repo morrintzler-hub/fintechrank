@@ -5,7 +5,7 @@ readTime: "9 min read"
 category: "Comparison"
 categoryColor: "#2563eb"
 description: "Europe's digital banks look alike from the app store. They are not alike underneath. Here is which ones hold real banking licences, where your deposits are protected, and who each suits."
-image: "/blog-best-neobanks-europe-2026.png"
+image: "/blog-best-neobanks-europe-2026.jpg"
 ---
 
 Europe has more credible digital banks than anywhere else, largely because an EU banking licence passports across the bloc: authorised in one member state, operating in all of them. The result is a shelf of apps that look close to identical.

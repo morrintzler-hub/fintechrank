@@ -219,7 +219,7 @@ const POSTS = [
     cat: 'Comparison', color: '#2563eb',
     date: 'December 3, 2026', time: '9 min',
     excerpt: "Europe's digital banks look alike from the app store. They are not alike underneath. Here is which ones hold real banking licences, where your deposits are protected, and who each suits.",
-    image: '/blog-best-neobanks-europe-2026.png',
+    image: '/blog-best-neobanks-europe-2026.jpg',
   },
   {
     title: 'Venmo vs Cash App vs Zelle 2026: Which Is Best for Sending Money?',
