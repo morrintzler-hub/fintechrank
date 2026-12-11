@@ -24,7 +24,7 @@ const LATEST_POST = {
 
 export default function HomePage() {
   const [search, setSearch]         = useState('')
-  const [counts, setCounts]         = useState({ all: 100 })
+  const [counts, setCounts]         = useState({})   // empty = still loading
 
   useEffect(() => {
     async function loadCounts() {
@@ -32,7 +32,7 @@ export default function HomePage() {
         .from('companies')
         .select('category')
         .eq('is_active', true)
-      if (!data) return
+      if (!data) { setCounts({ all: null }); return }   // null = load failed
       const c = { all: data.length }
       data.forEach(r => { c[r.category] = (c[r.category] || 0) + 1 })
       setCounts(c)

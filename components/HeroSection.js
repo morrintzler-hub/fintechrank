@@ -154,7 +154,7 @@ export default function HeroSection({
   }, [])
 
   const METRICS = [
-    { v: `${counts.all || 100}`, l: 'Companies' },
+    { v: counts.all ?? (counts.all === null ? '\u2014' : null), l: 'Companies' },
     { v: '6',    l: 'Categories' },
     { v: '48',   l: 'Features tracked' },
     { v: 'Live', l: 'Community updates' },
@@ -333,7 +333,12 @@ export default function HeroSection({
                 color: '#191c1e',
                 letterSpacing: '-0.02em',
                 lineHeight: 1,
-              }}>{m.v}</div>
+              }}>{m.v === null
+                ? <span className="skeleton" aria-label="Loading" style={{
+                    display:'inline-block', width:'2.2em', height:'0.85em',
+                    verticalAlign:'middle', borderRadius:4,
+                  }}/>
+                : m.v}</div>
               <div style={{
                 fontFamily: 'Manrope, sans-serif',
                 fontSize: 'clamp(8px, 1.8vw, 10px)',
