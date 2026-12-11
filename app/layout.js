@@ -42,25 +42,6 @@ export default function RootLayout({ children }) {
     <script dangerouslySetInnerHTML={{__html: "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DW3W1CYJ23');"}}/>
     <body>
 
-        {/* Intro animation - homepage only */}
-        <div id="fr-intro" role="presentation" style={{display:'none'}}>
-          <div className="intro-rule"></div>
-          <div className="intro-symbols">
-            <div className="intro-sym" data-sym="$">$</div>
-            <div className="intro-sym" data-sym="€">€</div>
-            <div className="intro-sym" data-sym="£">£</div>
-            <div className="intro-sym" data-sym="₿">₿</div>
-          </div>
-          <div className="intro-divider"></div>
-          <div className="intro-logo">
-            <span className="l-main">The Fintech</span>
-            <span className="l-accent">Rank</span>
-            <div className="intro-glow"></div>
-          </div>
-          <div className="intro-tagline">Compare · Research · Decide</div>
-          <div className="intro-rule-bottom"></div>
-        </div>
-
         {/* Subtle background */}
         <div className="bg-base" aria-hidden="true"></div>
 
@@ -136,24 +117,6 @@ export default function RootLayout({ children }) {
               window.addEventListener('scroll', function() {
                 nav.classList.toggle('nav-scrolled', window.scrollY > 20);
               }, { passive: true });
-            }
-
-            // Intro - homepage only, once per session
-            var isHome = window.location.pathname === '/';
-            var intro = document.getElementById('fr-intro');
-            if (intro && isHome && !sessionStorage.getItem('tfr_intro_v4')) {
-              sessionStorage.setItem('tfr_intro_v4', '1');
-              intro.style.display = 'flex';
-              document.body.style.overflow = 'hidden';
-              function dismiss() {
-                intro.classList.add('hide');
-                setTimeout(function() {
-                  intro.style.display = 'none';
-                  document.body.style.overflow = '';
-                }, 700);
-              }
-              intro.addEventListener('click', dismiss);
-              setTimeout(dismiss, 3800);
             }
 
             // Scroll animations
