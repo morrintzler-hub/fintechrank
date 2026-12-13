@@ -15,11 +15,11 @@ const SUGGEST_PILLS = [
 ]
 
 const LATEST_POST = {
-  href: '/blog/venmo-vs-cash-app-vs-zelle-2026',
+  href: '/blog/monzo-vs-starling-2026',
   tag: 'Comparison',
-  title: 'Venmo vs Cash App vs Zelle 2026: Which Is Best for Sending Money?',
+  title: 'Monzo vs Starling 2026: Which UK Digital Bank Is Better?',
   subtitle: 'New article · 9 minute read',
-  description: "Zelle moved $1.2 trillion in 2025, Venmo charges 3% on credit cards, and Cash App now caps instant transfers at $75. How the three compare on fees, insurance and what happens when a payment goes wrong.",
+  description: "FSCS protection quietly rose to £120,000 in December 2025, Monzo now sells four personal plans and Starling still sells none. How the two UK digital banks differ on fees abroad, savings rates and regulatory record.",
 }
 
 export default function HomePage() {
