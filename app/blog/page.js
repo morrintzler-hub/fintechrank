@@ -230,6 +230,15 @@ const POSTS = [
     excerpt: 'Zelle moved $1.2 trillion in 2025, Venmo charges 3% on credit cards, and Cash App now caps instant transfers at $75. How the three compare on fees, insurance and what happens when a payment goes wrong.',
     image: '/blog-venmo-vs-cash-app-vs-zelle-2026.jpg',
   },
+  {
+    title: 'Monzo vs Starling 2026: Which UK Digital Bank Is Better?',
+    slug: 'monzo-vs-starling-2026',
+    published: true,
+    cat: 'Comparison', color: '#2563eb',
+    date: 'December 13, 2026', time: '9 min',
+    excerpt: 'FSCS protection quietly rose to £120,000 in December 2025, Monzo now sells four personal plans and Starling still sells none. How the two UK digital banks differ on fees abroad, savings rates and regulatory record.',
+    image: '/blog-monzo-vs-starling-2026.png',
+  },
 ]
 
 // Hero SVG image for the published Stripe vs PayPal post
