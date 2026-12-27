@@ -35,7 +35,7 @@ No, and that deserves credit.
 Binance said it would "absorb the financial impact of the stolen funds, not our users," and set aside more than $6.34 billion to do so. The money came from the **Secure Asset Fund for Users (SAFU)**, the Futures Insurance Fund surplus, and Binance's own corporate treasury.
 
 | Date (2026) | What happened |
-| --- | --- |
+|---|---|
 | 29 October | Approximately $6.34bn drained from hot wallets; withdrawals suspended |
 | 31 October | About 90% of affected assets replenished; proof of reserves snapshot taken |
 | 1 November | Withdrawals begin reopening in phases |
